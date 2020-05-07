@@ -2,7 +2,7 @@
   [Editor menu](#editor-menu)
   [MAL](#mal)
   [Tracks](#tracks)
- [Anime](#anime)
+- [Anime](#anime)
  [Companies](#companies)
  [Kitsu](#kitsu)
 [Company page](#company-page-edit)
